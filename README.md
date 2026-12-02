@@ -1,11 +1,12 @@
 # Inventory stock model with stock predictions
-This model creates syntethic inventory stock data for 2 years by generating random products with different characteristics. Within the analysis notebook the invertory stock is analysed for two different delivery prediction schemes, including a possible IT shutdown. Future analysis could be done on work activities, theft, promotions etc...
+The current model creates syntethic inventory stock data for 2 years by generating random products with different characteristics. Within the analysis notebook the invertory stock is analysed for two different delivery prediction schemes, including a possible IT shutdown. Future analysis could be done on work activities, theft, promotions etc...
 
 ## files:
   - Model_git.ipynb generates the data 
   - Analysis.ipynb is a example analysis file for the output of the model
   - Dirichle folder includes the inventory stock predictions based on updating a pmf and using a dirichlet distribution
   - Functions_stock_generation.py & Initialize_product.py are files called in the Model_git.ipynb for stock generation
+  - Presentation and posters include powerpoints and posters of the current model as well as future concepts 
 
 
 
